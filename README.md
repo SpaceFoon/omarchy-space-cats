@@ -99,6 +99,10 @@ Both are seconds of idle time; the example runs the screensaver for 15 minutes b
 recording), using Omarchy's JetBrains Mono font. It needs Pillow and ffmpeg, which the screensaver
 itself does not.
 
+## Support development
+
+This tool is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License
 
 MIT
